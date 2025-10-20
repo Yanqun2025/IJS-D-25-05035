@@ -1,0 +1,26 @@
+{
+    "id": "0434CA3B",
+    "path": "C:/Users/liyan/Desktop/GSE231693/三个数据集差异分析/GSE76808差异分析/scripts/03_diff_limma.R",
+    "project_path": "scripts/03_diff_limma.R",
+    "type": "r_source",
+    "hash": "1915398900",
+    "contents": "",
+    "dirty": false,
+    "created": 1706316196120.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "19,45",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1706237076,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1706237076,
+    "read_only": false,
+    "read_only_alternatives": []
+}

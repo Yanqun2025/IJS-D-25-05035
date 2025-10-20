@@ -1,0 +1,26 @@
+{
+    "id": "2FFB905F",
+    "path": "C:/Users/liyan/Desktop/GSE231693衰老分析20240324/机器学习16个基因进行筛选/枪手学长随机森林/GSE231693LMDEG随机森林.R",
+    "project_path": "GSE231693LMDEG随机森林.R",
+    "type": "r_source",
+    "hash": "1886380882",
+    "contents": "",
+    "dirty": false,
+    "created": 1709291285866.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "57,11",
+        "scrollLine": "43"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1712569893,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1712569893313,
+    "read_only": false,
+    "read_only_alternatives": []
+}

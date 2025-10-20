@@ -1,0 +1,26 @@
+{
+    "id": "303C95EA",
+    "path": "C:/Users/liyan/Desktop/GSE231693衰老分析20240324/机器学习16个基因进行筛选/枪手学长SVM/GSE231693LMDEG-SVM.R",
+    "project_path": "GSE231693LMDEG-SVM.R",
+    "type": "r_source",
+    "hash": "2594661629",
+    "contents": "",
+    "dirty": false,
+    "created": 1709289064338.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "62,0",
+        "scrollLine": "40"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1712573007,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1712573007799,
+    "read_only": false,
+    "read_only_alternatives": []
+}

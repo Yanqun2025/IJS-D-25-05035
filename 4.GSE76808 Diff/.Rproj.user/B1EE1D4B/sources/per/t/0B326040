@@ -1,0 +1,26 @@
+{
+    "id": "0B326040",
+    "path": "C:/Users/liyan/Desktop/GSE231693/三个数据集差异分析/GSE76808差异分析/scripts/3、GSE81292 Heatmap_volcano.R",
+    "project_path": "scripts/3、GSE81292 Heatmap_volcano.R",
+    "type": "r_source",
+    "hash": "1863940379",
+    "contents": "",
+    "dirty": false,
+    "created": 1706316104713.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "14,1",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1706107867,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1706107867,
+    "read_only": false,
+    "read_only_alternatives": []
+}

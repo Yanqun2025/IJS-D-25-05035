@@ -1,0 +1,26 @@
+{
+    "id": "1990FD0A",
+    "path": "C:/Users/liyan/Desktop/GSE231693/三个数据集差异分析/GSE76808差异分析/scripts/01_read_data.R",
+    "project_path": "scripts/01_read_data.R",
+    "type": "r_source",
+    "hash": "3094736496",
+    "contents": "",
+    "dirty": false,
+    "created": 1701417216704.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "24,0",
+        "scrollLine": "10"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1706536026,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1706536026953,
+    "read_only": false,
+    "read_only_alternatives": []
+}

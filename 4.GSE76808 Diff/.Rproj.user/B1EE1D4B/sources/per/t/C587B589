@@ -1,0 +1,26 @@
+{
+    "id": "C587B589",
+    "path": "C:/Users/liyan/Desktop/GSE231693/三个数据集差异分析/GSE76808差异分析/scripts/02_probe_redup.R",
+    "project_path": "scripts/02_probe_redup.R",
+    "type": "r_source",
+    "hash": "4067173126",
+    "contents": "",
+    "dirty": false,
+    "created": 1706316208903.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "93,0",
+        "scrollLine": "82"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1706535874,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1706535874763,
+    "read_only": false,
+    "read_only_alternatives": []
+}

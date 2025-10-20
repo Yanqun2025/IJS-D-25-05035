@@ -1,0 +1,26 @@
+{
+    "id": "F58F33DB",
+    "path": "D:/生信文章/GSE231693衰老分析20240324/8.机器学习16个基因进行筛选得到4个hubgene/枪手学长Lasso回归分析/GSE231693LMDEGlasso回归.R",
+    "project_path": "GSE231693LMDEGlasso回归.R",
+    "type": "r_source",
+    "hash": "654778447",
+    "contents": "",
+    "dirty": false,
+    "created": 1709295600457.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "76,0",
+        "scrollLine": "55"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1712569315,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1712569315596,
+    "read_only": false,
+    "read_only_alternatives": []
+}
